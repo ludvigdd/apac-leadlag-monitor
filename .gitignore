@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# uv
+# uv.lock IS committed — that's intentional, it pins exact versions
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files — never commit data
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.sqlite3
+data/storage/*.db
+data/storage/*.sqlite*
+!data/storage/.gitkeep
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+
+# Project-specific
+notebooks/exploration/*.ipynb
+!notebooks/exploration/.gitkeep
+
+# Personal working files — kept local, not pushed
+CLAUDE.md
+STATE.md
+
+# Personal working files — kept local, not pushed
+
+CLAUDE.md
+
+STATE.md
+
+ROADMAP.md
